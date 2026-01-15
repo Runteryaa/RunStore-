@@ -1,0 +1,37 @@
+Starting project at /app
+Starting Metro Bundler
+The following packages should be updated for best compatibility with the installed expo version:
+  react-native-worklets@0.7.1 - expected version: 0.5.1
+Your project may not work correctly until you install the expected versions of the packages.
+Waiting on http://localhost:8081
+Logs for your project will appear below.
+Web ./index.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+Web ./index.js ▓▓▓▓▓▓▓▓▓░░░░░░░ 59.2% ( 58/137)
+Web ./index.js ▓▓▓▓▓▓▓▓▓░░░░░░░ 59.2% (312/464)
+| Warning: Unknown at rule: @tailwind (global.css:1:10):
+| > 1 | @tailwind base;
+|     |          ^
+|   2 | @tailwind components;
+|   3 | @tailwind utilities;
+|   4 |
+| Warning: Unknown at rule: @tailwind (global.css:2:10):
+|   1 | @tailwind base;
+| > 2 | @tailwind components;
+|     |          ^
+|   3 | @tailwind utilities;
+|   4 |
+| Warning: Unknown at rule: @tailwind (global.css:3:10):
+|   1 | @tailwind base;
+|   2 | @tailwind components;
+| > 3 | @tailwind utilities;
+|     |          ^
+|   4 |
+| (node:15954) DeprecationWarning: Passing lineNumber and colNumber is deprecated to @babel/code-frame. Please use `codeFrameColumns`.
+| (Use `node --trace-deprecation ...` to show where the warning was created)
+Web ./index.js ▓▓▓▓▓▓▓▓▓░░░░░░░ 59.2% ( 524/2357)
+Web ./index.js ▓▓▓▓▓▓▓▓▓░░░░░░░ 59.2% (1515/2394)
+Web ./index.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░ 90.6% (2314/2434)
+Web ./index.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 95.2% (2573/2651)
+Web ./index.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 96.8% (2779/2824)
+Web Bundled 27553ms index.js (2956 modules)
+ LOG  [web] Logs will appear in the browser console
