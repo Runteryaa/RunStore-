@@ -5,14 +5,18 @@ import {
   ScrollView,
   FlatList,
   ActivityIndicator,
+  TouchableOpacity,
 } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
+import { useRouter } from "expo-router";
+import { Search } from "lucide-react-native";
 import { AppCard } from "../../src/components/AppCard";
 import { CategoryFilter } from "../../src/components/CategoryFilter";
 import { getAllApps } from "../../src/services/appService";
 import { Category, App } from "../../src/types";
 
 export default function HomeScreen() {
+  const router = useRouter();
   const [selectedCategory, setSelectedCategory] = useState<Category>("All");
   const [apps, setApps] = useState<App[]>([]);
   const [isLoading, setIsLoading] = useState(true);
@@ -121,6 +125,17 @@ export default function HomeScreen() {
             Discover amazing apps
           </Text>
         </View>
+
+        {/* Search Bar Trigger */}
+        <TouchableOpacity
+          className="mx-4 mb-4 flex-row items-center rounded-xl bg-gray-100 px-4 py-3"
+          onPress={() => router.push("/(main)/search")}
+        >
+          <Search size={20} color="#9ca3af" />
+          <Text className="ml-3 text-sm text-gray-500">
+            Search for apps and games
+          </Text>
+        </TouchableOpacity>
 
         {/* Category Filter */}
         <View className="bg-white">
