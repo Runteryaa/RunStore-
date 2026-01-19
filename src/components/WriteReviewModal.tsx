@@ -11,7 +11,7 @@ import {
 } from "react-native";
 import { X } from "lucide-react-native";
 import { StarRatingInput } from "./StarRatingInput";
-import { addReview } from "../services/reviewService";
+import { addComment } from "../services/commentService";
 import { useAuthStore } from "../store/authStore";
 
 interface WriteReviewModalProps {
@@ -65,7 +65,7 @@ export function WriteReviewModal({
     setIsSubmitting(true);
 
     try {
-      await addReview(appId, {
+      await addComment(appId, {
         appId,
         userId: user.id,
         userName: user.displayName || user.email.split("@")[0],

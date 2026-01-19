@@ -25,8 +25,8 @@ import {
 import { getAppById } from "../../../src/services/appService";
 import { ScreenshotCarousel } from "../../../src/components/ScreenshotCarousel";
 import { WriteReviewModal } from "../../../src/components/WriteReviewModal";
-import { App, Review } from "../../../src/types";
-import { getReviews } from "../../../src/services/reviewService";
+import { App, Comment } from "../../../src/types";
+import { getComments } from "../../../src/services/commentService";
 import { useAuthStore } from "../../../src/store/authStore";
 
 function formatDownloads(downloads: number): string {
@@ -92,7 +92,7 @@ function StatItem({
   );
 }
 
-function ReviewCard({ review }: { review: Review }) {
+function ReviewCard({ review }: { review: Comment }) {
   return (
     <View className="mb-4 rounded-xl bg-gray-50 p-4">
       <View className="flex-row items-center justify-between">
@@ -122,7 +122,7 @@ export default function AppDetailScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
   const router = useRouter();
   const [isDescriptionExpanded, setIsDescriptionExpanded] = useState(false);
-  const [reviews, setReviews] = useState<Review[]>([]);
+  const [reviews, setReviews] = useState<Comment[]>([]);
   const [isReviewModalVisible, setIsReviewModalVisible] = useState(false);
   const [isLoadingReviews, setIsLoadingReviews] = useState(true);
   const [app, setApp] = useState<App | null>(null);
@@ -151,7 +151,7 @@ export default function AppDetailScreen() {
     if (!id) return;
     setIsLoadingReviews(true);
     try {
-      const fetchedReviews = await getReviews(id);
+      const fetchedReviews = await getComments(id);
       setReviews(fetchedReviews);
     } catch (error) {
       console.error("Error fetching reviews:", error);
@@ -405,6 +405,12 @@ export default function AppDetailScreen() {
               <Text className="text-sm text-gray-500">Size</Text>
               <Text className="text-sm font-medium text-gray-900">
                 {app.size}
+              </Text>
+            </View>
+            <View className="flex-row justify-between border-b border-gray-200 py-3">
+              <Text className="text-sm text-gray-500">Updated</Text>
+              <Text className="text-sm font-medium text-gray-900">
+                {formatDate(app.updateDate)}
               </Text>
             </View>
             <View className="flex-row justify-between border-b border-gray-200 py-3">

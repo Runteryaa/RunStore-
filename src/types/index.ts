@@ -8,9 +8,10 @@ export interface App {
   iconUrl: string;
   screenshots: string[];
   apkUrl: string;
-  rating: number;
+  rating: number; // Calculated from comments
   downloads: number;
-  releaseDate: number;
+  releaseDate: number; // Timestamp
+  updateDate: number; // Timestamp
   developer: string;
 }
 
@@ -23,7 +24,7 @@ export type Category =
   | "Entertainment"
   | "Education";
 
-export interface Review {
+export interface Comment {
   id: string;
   appId: string;
   userId: string;
