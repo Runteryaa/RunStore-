@@ -351,7 +351,7 @@ export default function AppDetailScreen() {
             className="w-full items-center justify-center rounded-xl bg-green-600 py-4"
           >
             <Text className="text-base font-semibold text-white">
-              Install
+              Download APK
             </Text>
           </TouchableOpacity>
         </View>
@@ -405,6 +405,12 @@ export default function AppDetailScreen() {
               <Text className="text-sm text-gray-500">Size</Text>
               <Text className="text-sm font-medium text-gray-900">
                 {app.size}
+              </Text>
+            </View>
+            <View className="flex-row justify-between border-b border-gray-200 py-3">
+              <Text className="text-sm text-gray-500">Updated</Text>
+              <Text className="text-sm font-medium text-gray-900">
+                {app.updateDate ? formatDate(app.updateDate) : "N/A"}
               </Text>
             </View>
             <View className="flex-row justify-between border-b border-gray-200 py-3">
