@@ -207,6 +207,20 @@ export default function RegisterScreen() {
                   variant="secondary"
                 />
               </View>
+
+              <View className="mt-8 flex-row items-center">
+                <View className="h-px flex-1 bg-gray-200" />
+                <Text className="mx-4 text-sm text-gray-500">Or continue with</Text>
+                <View className="h-px flex-1 bg-gray-200" />
+              </View>
+
+              <View className="mt-6">
+                <Button
+                  title="Sign up with Google"
+                  onPress={() => Alert.alert("Google Sign-In", "Google Sign-In is not yet configured.")}
+                  variant="outline"
+                />
+              </View>
             </View>
 
             {/* Terms */}

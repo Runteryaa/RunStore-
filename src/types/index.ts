@@ -11,6 +11,7 @@ export interface App {
   rating: number;
   downloads: number;
   releaseDate: number;
+  updateDate: number;
   developer: string;
 }
 
