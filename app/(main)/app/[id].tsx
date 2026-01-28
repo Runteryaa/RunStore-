@@ -402,6 +402,12 @@ export default function AppDetailScreen() {
               </Text>
             </View>
             <View className="flex-row justify-between border-b border-gray-200 py-3">
+              <Text className="text-sm text-gray-500">Last Updated</Text>
+              <Text className="text-sm font-medium text-gray-900">
+                {formatDate(app.updateDate)}
+              </Text>
+            </View>
+            <View className="flex-row justify-between border-b border-gray-200 py-3">
               <Text className="text-sm text-gray-500">Size</Text>
               <Text className="text-sm font-medium text-gray-900">
                 {app.size}
