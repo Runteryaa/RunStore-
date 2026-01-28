@@ -207,6 +207,33 @@ export default function RegisterScreen() {
                   variant="secondary"
                 />
               </View>
+
+              {/* Google Sign In Placeholder */}
+              <View className="mt-6">
+                <View className="relative mb-4">
+                  <View className="absolute inset-0 flex items-center">
+                    <View className="w-full border-t border-gray-200" />
+                  </View>
+                  <View className="relative flex justify-center text-center">
+                    <Text className="bg-white px-2 text-sm text-gray-500">
+                      Or continue with
+                    </Text>
+                  </View>
+                </View>
+                <TouchableOpacity
+                  className="flex-row items-center justify-center rounded-xl border border-gray-300 bg-white py-3"
+                  onPress={() =>
+                    Alert.alert(
+                      "Google Sign-In",
+                      "Google Authentication requires configuration in Firebase Console and Google Cloud Console."
+                    )
+                  }
+                >
+                  <Text className="ml-2 font-semibold text-gray-700">
+                    Google
+                  </Text>
+                </TouchableOpacity>
+              </View>
             </View>
 
             {/* Terms */}

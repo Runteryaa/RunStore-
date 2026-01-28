@@ -29,6 +29,7 @@ export const mockApps: App[] = [
     rating: 4.5,
     downloads: 1500000,
     releaseDate: Date.now() - 86400000 * 30,
+    updateDate: Date.now() - 86400000 * 30 + 86400000,
     developer: "GameStudio Inc.",
   },
   {
@@ -48,6 +49,7 @@ export const mockApps: App[] = [
     rating: 4.8,
     downloads: 500000,
     releaseDate: Date.now() - 86400000 * 7,
+    updateDate: Date.now() - 86400000 * 7 + 86400000,
     developer: "ProductivityApps LLC",
   },
   {
@@ -67,6 +69,7 @@ export const mockApps: App[] = [
     rating: 4.3,
     downloads: 2000000,
     releaseDate: Date.now() - 86400000 * 14,
+    updateDate: Date.now() - 86400000 * 14 + 86400000,
     developer: "ToolMakers",
   },
   {
@@ -87,6 +90,7 @@ export const mockApps: App[] = [
     rating: 4.6,
     downloads: 10000000,
     releaseDate: Date.now() - 86400000 * 3,
+    updateDate: Date.now() - 86400000 * 3 + 86400000,
     developer: "SocialTech Corp",
   },
   {
@@ -106,6 +110,7 @@ export const mockApps: App[] = [
     rating: 4.4,
     downloads: 5000000,
     releaseDate: Date.now() - 86400000 * 21,
+    updateDate: Date.now() - 86400000 * 21 + 86400000,
     developer: "Entertainment Plus",
   },
   {
@@ -125,6 +130,7 @@ export const mockApps: App[] = [
     rating: 4.9,
     downloads: 750000,
     releaseDate: Date.now() - 86400000 * 5,
+    updateDate: Date.now() - 86400000 * 5 + 86400000,
     developer: "EduTech Solutions",
   },
   {
@@ -144,6 +150,7 @@ export const mockApps: App[] = [
     rating: 4.7,
     downloads: 3000000,
     releaseDate: Date.now() - 86400000 * 10,
+    updateDate: Date.now() - 86400000 * 10 + 86400000,
     developer: "PuzzleGames Studio",
   },
   {
@@ -163,6 +170,7 @@ export const mockApps: App[] = [
     rating: 4.2,
     downloads: 8000000,
     releaseDate: Date.now() - 86400000 * 45,
+    updateDate: Date.now() - 86400000 * 45 + 86400000,
     developer: "ToolMakers",
   },
   {
@@ -182,6 +190,7 @@ export const mockApps: App[] = [
     rating: 4.6,
     downloads: 1200000,
     releaseDate: Date.now() - 86400000 * 2,
+    updateDate: Date.now() - 86400000 * 2 + 86400000,
     developer: "ProductivityApps LLC",
   },
   {
@@ -201,6 +210,7 @@ export const mockApps: App[] = [
     rating: 4.5,
     downloads: 4500000,
     releaseDate: Date.now() - 86400000 * 8,
+    updateDate: Date.now() - 86400000 * 8 + 86400000,
     developer: "CreativeTools Inc.",
   },
   {
@@ -220,6 +230,7 @@ export const mockApps: App[] = [
     rating: 4.4,
     downloads: 2500000,
     releaseDate: Date.now() - 86400000 * 12,
+    updateDate: Date.now() - 86400000 * 12 + 86400000,
     developer: "HealthTech Labs",
   },
   {
@@ -239,6 +250,7 @@ export const mockApps: App[] = [
     rating: 4.7,
     downloads: 15000000,
     releaseDate: Date.now() - 86400000 * 1,
+    updateDate: Date.now() - 86400000 * 1 + 86400000,
     developer: "MusicTech Global",
   },
 ];
